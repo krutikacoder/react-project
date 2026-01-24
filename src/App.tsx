@@ -1,30 +1,19 @@
-import React from "react"
-import Home from "./Home"
-import PersonDeatils from "./PersonDetails"
-import Teams from "./Teams"
-import SignIn from "./SignIn"
-import UserDetails from "./UserDetails"
+import Header from "./components/Header";
+import About from "./components/About";
+import Skills from "./components/Skills";
+import Projects from "./components/Projects";
+import Contact from "./components/Contact";
+
 function App() {
-  
-  const Details={
-     FName:"Krutika",
-     LName:"Naktode",
-     Age:20
-
-  }
-
-  const IPL=["RCB","CSK","MI"];
-
   return (
-    <>
-      <Home name="krutika" age={20} profe={true}/>
-      <PersonDeatils Details={Details}/>
-      <Teams IPL={IPL}/>
-      <SignIn/>
-      <UserDetails/>
-       
-    </>
-  )
+    <div>
+      <Header />
+      <About />
+      <Skills />
+      <Projects />
+      <Contact />
+    </div>
+  );
 }
 
-export default App
+export default App;
