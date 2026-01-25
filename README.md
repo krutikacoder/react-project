@@ -1,16 +1,57 @@
-# React + Vite
+# React Hooks Practice Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is built to practice and understand **React Hooks** with clear examples.
 
-Currently, two official plugins are available:
+Each hook is implemented on a **separate page** to keep learning simple and organized.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## Topics Covered
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Props
+- State management
+- Side effects
+- DOM references
+- Context API
+- Reducer pattern
+- Custom Hooks
+- Performance optimization
+- Form handling
+- API integration
+- Data fetching & caching
+- List virtualization
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## How to Run the Project
+
+- Install dependencies
+- Start the development server
+- Open the project in the browser
+
+*(Built using Vite for fast development)*
+
+---
+
+## Purpose
+
+- Improve React fundamentals
+- Understand real-world hook usage
+- Practice clean and reusable logic
+- Prepare for React interviews
+
+---
+
+## Tech Stack
+
+- React
+- Vite
+- JavaScript
+- CSS
+
+---
+
+## Author
+
+**Krutika Naktode**  
+React Developer
