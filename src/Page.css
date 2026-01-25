@@ -1,0 +1,21 @@
+.explain-box {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f1f5f9;
+  border-left: 4px solid #2563eb;
+  border-radius: 4px;
+  font-size: 18px;
+}
+
+.explain-box h3 {
+  margin-bottom: 8px;
+  color: #2563eb;
+}
+
+.explain-box ul {
+  padding-left: 18px;
+}
+
+.explain-box li {
+  margin-bottom: 6px;
+}
